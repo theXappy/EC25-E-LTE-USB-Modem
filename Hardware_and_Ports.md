@@ -1,6 +1,6 @@
 # Know your dongle: the Quectel EC25-E
 
-Everything in this repo was done with a cheap LTE USB dongle from AliExpress. Under the plastic it is a
+Everything in this repo was done with the "4G LTE USB Modem" from AliExpress. Under the plastic it is a
 **Quectel EC25-E** module. This page is how to confirm you have the same thing and how to find its ports.
 
 ## Identity
