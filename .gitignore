@@ -1,0 +1,24 @@
+# --- Secrets: NEVER commit. Captures/dumps/key store contain live K_ASME, CK/IK, IMSI ---
+captures/
+*.pcap
+*.pcapng
+*.qmdl
+*.bin
+lte_keys_contexts.txt
+rd_modem*
+*.lzo
+
+# Allow the one harmless 28-byte modem script we ship for reverting
+!modem_backup/system_bin_sh.orig
+
+# --- Python / tooling ---
+.venv/
+__pycache__/
+*.pyc
+*.log
+
+# --- OS / editor ---
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
