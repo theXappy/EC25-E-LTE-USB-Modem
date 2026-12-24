@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="img/dongle.png" alt="EC25-E LTE USB dongle" width="480">
+<img src="img/dongle.png" alt="EC25-E LTE USB dongle" width="320">
 
 # 📡 EC25-E LTE USB Modem — Research & Tools
 
@@ -15,9 +15,8 @@ decryption · a root shell on the modem's Linux · and reading the stored K_ASME
 
 ## Intro
 
-This is a teardown-in-software of a ~$20 LTE USB dongle sold on AliExpress as a *"Q20X USB Wireless Dongle"*.
-Inside it is a **Quectel EC25-E** on a **Qualcomm MDM9607** — an ARM Cortex-A7 running Linux beside a Hexagon
-modem DSP.
+This is a teardown-in-software of a cheap LTE USB dongle from AliExpress — a **Quectel EC25-E** on a
+**Qualcomm MDM9607** (an ARM Cortex-A7 running Linux beside a Hexagon modem DSP).
 
 ```
 ATI

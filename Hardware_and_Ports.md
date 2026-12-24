@@ -1,8 +1,7 @@
 # Know your dongle: the Quectel EC25-E
 
-Everything in this repo was done with a cheap LTE USB dongle sold on AliExpress as a *"Q20X USB Wireless
-Dongle"* (internal antenna). Under the plastic it is a **Quectel EC25-E** module. This page is how to confirm
-you have the same thing and how to find its ports.
+Everything in this repo was done with a cheap LTE USB dongle from AliExpress. Under the plastic it is a
+**Quectel EC25-E** module. This page is how to confirm you have the same thing and how to find its ports.
 
 ## Identity
 
