@@ -22,15 +22,22 @@ Interfaces   DM · AT · NMEA · Modem · WWAN
 
 ## Guides
 
+### 🧭 Start here
 - [Hardware and ports](Hardware_and_Ports.md)
+
+### 📡 Capture & decode
 - [Live capture with Wireshark](Live_Capture_with_Wireshark.md)
 - [SIM sniffing from DIAG](SIM_Sniffing_from_DIAG.md)
+- [DIAG logging limits](DIAG_Logging_Limits.md)
+
+### 🔑 Keys
 - [LTE key derivation and decryption](LTE_Key_Derivation_and_Decryption.md)
 - [Forcing authentication (AKA)](Forcing_Authentication_AKA.md)
 - [Extracting the stored K_ASME](Extracting_the_Stored_K_ASME.md)
+
+### 🐧 Into the modem's Linux
 - [Root shell via ADB](Root_Shell_via_ADB.md)
 - [Hidden AT commands](Hidden_AT_Commands.md)
-- [DIAG logging limits](DIAG_Logging_Limits.md)
 
 ## Tools
 
