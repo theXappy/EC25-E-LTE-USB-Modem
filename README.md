@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="img/dongle.png" alt="EC25-E LTE USB dongle" width="320">
+<img src="img/dongle.png" alt="EC25-E LTE USB dongle" width="128">
 
 # EC25-E LTE USB Modem
 
